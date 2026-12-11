@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+save_fishing.json
+save_2048.json
+conversation_history.jsonl
